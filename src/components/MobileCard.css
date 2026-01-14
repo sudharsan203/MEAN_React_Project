@@ -1,0 +1,110 @@
+.mobile-card {
+  background: linear-gradient(145deg, #ffffff, #f5f5f5);
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  max-width: 350px;
+}
+
+.mobile-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.mobile-image {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
+
+.mobile-image img {
+  max-width: 100%;
+  max-height: 180px;
+  object-fit: contain;
+  filter: drop-shadow(0 5px 15px rgba(0, 0, 0, 0.3));
+}
+
+.mobile-details {
+  padding: 20px;
+}
+
+.mobile-name {
+  font-size: 1.4rem;
+  color: #282c34;
+  margin: 0 0 8px 0;
+  font-weight: 600;
+}
+
+.mobile-brand {
+  color: #666;
+  font-size: 0.95rem;
+  margin: 0 0 10px 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.mobile-price {
+  font-size: 1.5rem;
+  color: #2ecc71;
+  font-weight: 700;
+  margin: 0 0 15px 0;
+}
+
+.mobile-specs {
+  border-top: 1px solid #eee;
+  padding-top: 15px;
+}
+
+.mobile-specs h4 {
+  color: #282c34;
+  margin: 0 0 10px 0;
+  font-size: 1rem;
+}
+
+.mobile-specs ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mobile-specs li {
+  padding: 6px 0;
+  font-size: 0.9rem;
+  color: #555;
+  border-bottom: 1px dashed #eee;
+}
+
+.mobile-specs li:last-child {
+  border-bottom: none;
+}
+
+.mobile-specs strong {
+  color: #282c34;
+}
+
+.select-btn {
+  width: 100%;
+  padding: 12px 20px;
+  margin-top: 15px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.select-btn:hover {
+  transform: scale(1.02);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.mobile-card {
+  cursor: pointer;
+}
